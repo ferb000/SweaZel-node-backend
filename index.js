@@ -69,6 +69,11 @@ io.on("connection", (socket) => {
     });
 });
 
+
+app.get("/check",(req,res)=>{
+    res.send("server is live");
+})
+
 server.listen(port, "0.0.0.0", () => {
     console.log(`Server started on port ${port}`);
 });
